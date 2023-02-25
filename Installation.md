@@ -4,6 +4,8 @@ This page contains installation instructions for every supported OS.
 
 ## Windows
 
+![sui-probe on Windows 7](https://user-images.githubusercontent.com/44648612/221360030-b7f602eb-d6a0-40e3-98e3-96b9ebdf5d6d.png)
+
 Sui probe was tested on Windows 7 and Windows 11.
 
 1) Go to [releases page][release-page]
